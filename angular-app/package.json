@@ -38,14 +38,14 @@
     "config": "^1.21.0",
     "core-js": "^2.4.1",
     "express": "^4.16.3",
-    "http-proxy-middleware": "^0.18.0",
+    "http-proxy-middleware": "^4.2.2",
     "jquery": "^3.2.1",
     "rxjs": "^5.1.0",
     "tether": "^1.4.0",
     "zone.js": "^0.8.4"
   },
   "devDependencies": {
-    "@angular/cli": "1.0.1",
+    "@angular/cli": "22.3.2",
     "@angular/compiler-cli": "^4.0.0",
     "@types/jasmine": "2.5.52",
     "@types/node": "7.0.5",
